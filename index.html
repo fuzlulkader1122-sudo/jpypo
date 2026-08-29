@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日本商標データベース - Japan Trademark Database</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <div class="header-left">
+            <div class="logo-area">
+                <img src="japan.png" alt="Logo" class="site-logo">
+                <div>
+                    <strong>特許庁</strong>
+                    <small>JPO</small>
+                </div>
+            </div>
+            <div class="site-title">
+                <h1>日本商標データベース</h1>
+                <span>JAPAN TRADEMARK DATABASE</span>
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="top-links">
+                <a href="#">本文へ</a>
+                <a href="#">サイトマップ</a>
+                <a href="#" class="lang-btn">🌐 English</a>
+            </div>
+            <div class="font-sizer">
+                <span>文字の大きさ</span>
+                <button class="active">小</button>
+                <button>中</button>
+                <button>大</button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#">🏠 ホーム</a></li>
+            <li><a href="#">商標検索</a></li>
+            <li><a href="#">商標出願・登録情報</a></li>
+            <li><a href="#">公報・資料 ▾</a></li>
+            <li><a href="#">各種手続き</a></li>
+            <li><a href="#">統計情報</a></li>
+            <li><a href="#">ヘルプ</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero-section">
+        <h2>商標を検索する</h2>
+        <p>名称・出願人・登録番号などから商標を検索できます</p>
+        
+        <div class="search-box">
+            <select class="search-select">
+                <option>文字列検索</option>
+            </select>
+            <input type="text" id="searchInput" placeholder="商標名、出願人名、登録番号などを入力してください (예: Apple, Tesla)">
+            <button id="searchBtn" class="search-btn">🔍 検索</button>
+        </div>
+        
+        <button class="detail-search-btn">詳細検索 ＋</button>
+    </section>
+
+    <div class="container" id="resultsContainer" style="display: none;">
+        <div class="card">
+            <h3>検索結果 (Search Results)</h3>
+            <div id="resultContent"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="content-grid">
+            
+            <div class="card quick-access">
+                <h3>クイックアクセス</h3>
+                <div class="qa-grid">
+                    <div class="qa-item">
+                        <span>🔍</span>
+                        <p>商標検索</p>
+                    </div>
+                    <div class="qa-item">
+                        <span>📄</span>
+                        <p>出願・登録<br>情報照会</p>
+                    </div>
+                    <div class="qa-item">
+                        <span>📖</span>
+                        <p>公報・資料<br>照会</p>
+                    </div>
+                    <div class="qa-item">
+                        <span>📥</span>
+                        <p>データ提供<br>(CSV)</p>
+                    </div>
+                    <div class="qa-item">
+                        <span>📊</span>
+                        <p>統計情報</p>
+                    </div>
+                    <div class="qa-item">
+                        <span>❓</span>
+                        <p>ヘルプ</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card news-card">
+                <h3>お知らせ</h3>
+                <ul class="news-list">
+                    <li><span class="date">2024/05/20</span> <a href="#">システムメンテナンスのお知らせ (5/25)</a></li>
+                    <li><span class="date">2024/04/01</span> <a href="#">商標検索システムの機能更新について</a></li>
+                    <li><span class="date">2024/03/15</span> <a href="#">データ提供サービスの更新について</a></li>
+                    <li><span class="date">2024/02/01</span> <a href="#">サイトリニューアルのお知らせ</a></li>
+                </ul>
+                <div class="news-more">
+                    <a href="#">お知らせ一覧 〉</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card about-card">
+            <div class="about-header">
+                <h3>日本商標データベースについて</h3>
+                <a href="#">データベースの概要 〉</a>
+            </div>
+            <p>日本商標データベースは、特許庁が提供する商標に関する情報検索サービスです。</p>
+            <p>日本国内における商標の出願・登録情報、公報、審決情報などを検索・照会することができます。</p>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-columns">
+            <div>
+                <strong>特許庁ホームページ</strong>
+                <p>https://www.jpo.go.jp/</p>
+            </div>
+            <div>
+                <strong>プライバシーポリシー</strong>
+                <p>個人情報の取り扱いについて</p>
+            </div>
+            <div>
+                <strong>利用規約</strong>
+                <p>本サービスの利用条件について</p>
+            </div>
+            <div>
+                <strong>リンク集</strong>
+                <p>関連サイトへのリンク</p>
+            </div>
+            <div>
+                <strong>お問い合わせ</strong>
+                <p>ご意見・ご質問はこちら</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright © Japan Patent Office. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
